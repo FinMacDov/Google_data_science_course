@@ -2,7 +2,7 @@
 Coursework & Project Repository
 
 ![Course](https://img.shields.io/badge/Course-Google%20Data%20Science-blue)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Status](https://img.shields.io/badge/Status-Inprogress-brightgreen)
 ![Language](https://img.shields.io/badge/Python-3.x-yellow)
 
 ---
